@@ -1,0 +1,41 @@
+---
+import { SITE_TITLE } from '../consts';
+---
+
+<header>
+  <nav>
+    <a href="/" class="logo">{SITE_TITLE}</a>
+    <div class="rule"></div>
+  </nav>
+</header>
+<style>
+  header {
+    padding: 2.5em 2em 0;
+    background: transparent;
+  }
+  nav {
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .logo {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.1em;
+    color: var(--forest);
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+  .logo:hover {
+    color: var(--sage);
+  }
+  .rule {
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin: 1em auto 0;
+  }
+</style>

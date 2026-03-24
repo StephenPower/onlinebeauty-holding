@@ -1,0 +1,493 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+---
+
+<!doctype html>
+<html lang="en" id="page">
+  <head>
+    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+  </head>
+  <body>
+    <!-- Background atmosphere -->
+    <div class="bg-mesh" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <Header />
+
+    <main>
+      <!-- Language toggle -->
+      <div class="lang-switch reveal reveal-1">
+        <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
+        <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
+      </div>
+
+      <!-- ─── English ─── -->
+      <div class="content" id="content-en">
+        <section class="hero reveal reveal-2">
+          <p class="eyebrow">Wholesale Beauty, Reimagined</p>
+          <h1>OnlineBeauty.bar</h1>
+          <h3>Factory-direct essentials, delivered on repeat</h3>
+        </section>
+
+        <div class="divider reveal reveal-3" aria-hidden="true">
+          <span></span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <path d="M6 0L7.5 4.5L12 6L7.5 7.5L6 12L4.5 7.5L0 6L4.5 4.5L6 0Z" fill="var(--gold)"/>
+          </svg>
+          <span></span>
+        </div>
+
+        <section class="intro reveal reveal-3">
+          <p class="lead">
+            Unlike consumer discovery boxes, we deliver the professional-grade
+            products your salon uses every day — sourced factory-direct and
+            shipped on a schedule you set.
+          </p>
+          <p class="lead">
+            Lower costs. Zero stockouts. More margin on every service.
+          </p>
+        </section>
+
+        <div class="grid reveal reveal-4">
+          <div class="feature-card">
+            <span class="feature-num">01</span>
+            <h4>Factory-Direct Pricing</h4>
+            <p>
+              We cut out the middlemen so you keep more of every dollar. No
+              distributor markups, no brand rep commissions.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">02</span>
+            <h4>Auto-Ship Subscriptions</h4>
+            <p>
+              Your back bar restocked automatically, every month. Set it and
+              forget it — never run out mid-week again.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">03</span>
+            <h4>High-Turnover Consumables</h4>
+            <p>
+              The products that run out fast, always in stock and on the way.
+              Focused on what your business actually uses.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">04</span>
+            <h4>Referral Rewards</h4>
+            <p>
+              Earn when you share what works for your business. Salon owners
+              trust other salon owners — we built around that.
+            </p>
+          </div>
+        </div>
+
+        <section class="audience reveal reveal-5">
+          <h2>Who It's For</h2>
+          <div class="audience-grid">
+            <div class="audience-item">
+              <h4>Salon Owners</h4>
+              <p>Reduce product costs and protect your margins.</p>
+            </div>
+            <div class="audience-item">
+              <h4>Beauty Professionals</h4>
+              <p>Wholesale pricing without minimum orders or contracts.</p>
+            </div>
+            <div class="audience-item">
+              <h4>Resellers</h4>
+              <p>Build recurring revenue with curated boxes for your network.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta reveal reveal-6">
+          <blockquote>
+            Your products are eating your profit.<br />
+            <em>We fix that.</em>
+          </blockquote>
+        </section>
+
+        <div class="badge reveal reveal-7">
+          <span>Coming Soon</span>
+        </div>
+      </div>
+
+      <!-- ─── Spanish ─── -->
+      <div class="content hidden" id="content-es">
+        <section class="hero reveal reveal-2">
+          <p class="eyebrow">Belleza al Por Mayor, Reinventada</p>
+          <h1>OnlineBeauty.bar</h1>
+          <h3>Esenciales directo de fábrica, entregados cada mes</h3>
+        </section>
+
+        <div class="divider reveal reveal-3" aria-hidden="true">
+          <span></span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <path d="M6 0L7.5 4.5L12 6L7.5 7.5L6 12L4.5 7.5L0 6L4.5 4.5L6 0Z" fill="var(--gold)"/>
+          </svg>
+          <span></span>
+        </div>
+
+        <section class="intro reveal reveal-3">
+          <p class="lead">
+            A diferencia de las cajas para consumidores, entregamos los productos
+            profesionales que tu salón usa todos los días — directo de fábrica y
+            enviados en el horario que tú elijas.
+          </p>
+          <p class="lead">
+            Costos más bajos. Sin faltantes. Más ganancia en cada servicio.
+          </p>
+        </section>
+
+        <div class="grid reveal reveal-4">
+          <div class="feature-card">
+            <span class="feature-num">01</span>
+            <h4>Precios Directo de Fábrica</h4>
+            <p>
+              Eliminamos los intermediarios para que conserves más de cada dólar.
+              Sin sobrecargos de distribuidores ni comisiones de representantes.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">02</span>
+            <h4>Envío Automático</h4>
+            <p>
+              Tu inventario reabastecido automáticamente, cada mes. Configúralo
+              y olvídate — nunca te quedes sin productos a mitad de semana.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">03</span>
+            <h4>Consumibles de Alto Rotación</h4>
+            <p>
+              Los productos que se agotan rápido, siempre en stock y en camino.
+              Enfocados en lo que tu negocio realmente usa.
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">04</span>
+            <h4>Recompensas por Referidos</h4>
+            <p>
+              Gana cuando compartes lo que funciona para tu negocio. Los dueños
+              de salones confían en otros dueños — construimos alrededor de eso.
+            </p>
+          </div>
+        </div>
+
+        <section class="audience reveal reveal-5">
+          <h2>¿Para Quién Es?</h2>
+          <div class="audience-grid">
+            <div class="audience-item">
+              <h4>Dueños de Salones</h4>
+              <p>Reduce costos de productos y protege tus márgenes.</p>
+            </div>
+            <div class="audience-item">
+              <h4>Profesionales de Belleza</h4>
+              <p>Precios mayoristas sin pedidos mínimos ni contratos.</p>
+            </div>
+            <div class="audience-item">
+              <h4>Revendedores</h4>
+              <p>Construye ingresos recurrentes con cajas curadas para tu red.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta reveal reveal-6">
+          <blockquote>
+            Tus productos se están comiendo tus ganancias.<br />
+            <em>Nosotros lo solucionamos.</em>
+          </blockquote>
+        </section>
+
+        <div class="badge reveal reveal-7">
+          <span>Próximamente</span>
+        </div>
+      </div>
+    </main>
+
+    <Footer />
+
+    <script>
+      const buttons = document.querySelectorAll('.lang-btn');
+      const contentEn = document.getElementById('content-en');
+      const contentEs = document.getElementById('content-es');
+      const page = document.getElementById('page');
+
+      function switchLang(lang) {
+        buttons.forEach((b) => b.classList.remove('active'));
+        document.querySelector(`[data-lang="${lang}"]`).classList.add('active');
+
+        if (lang === 'es') {
+          contentEn.classList.add('hidden');
+          contentEs.classList.remove('hidden');
+          page.setAttribute('lang', 'es');
+        } else {
+          contentEs.classList.add('hidden');
+          contentEn.classList.remove('hidden');
+          page.setAttribute('lang', 'en');
+        }
+
+        // Re-trigger reveal animations
+        const els = document.querySelectorAll(`#content-${lang} .reveal`);
+        els.forEach((el) => {
+          el.style.animation = 'none';
+          el.offsetHeight; // force reflow
+          el.style.animation = '';
+        });
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchLang(btn.getAttribute('data-lang'));
+        });
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  /* ── Background atmosphere ── */
+  .bg-mesh {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 10%, rgba(163, 212, 205, 0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 80% at 85% 80%, rgba(196, 162, 101, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse 50% 50% at 50% 50%, rgba(43, 45, 64, 0.03) 0%, transparent 70%);
+  }
+
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.35;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  }
+
+  /* ── Language toggle ── */
+  .lang-switch {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.25em;
+    padding: 1.5em 0 0;
+  }
+  .lang-btn {
+    background: none;
+    border: 1px solid transparent;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 0.75em;
+    font-weight: 500;
+    color: var(--ink-muted);
+    cursor: pointer;
+    padding: 0.3em 0.75em;
+    border-radius: 99px;
+    letter-spacing: 0.06em;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .lang-btn:hover {
+    color: var(--forest);
+    border-color: var(--cream-dark);
+  }
+  .lang-btn.active {
+    color: var(--forest);
+    font-weight: 600;
+    border-color: var(--forest);
+    background: rgba(43, 45, 64, 0.04);
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    text-align: center;
+    padding: 3em 0 2em;
+  }
+  .eyebrow {
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25em;
+  }
+  .hero h1 {
+    margin-bottom: 0.2em;
+  }
+  .hero h3 {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* ── Divider ── */
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 0.5em 0 1.5em;
+  }
+  .divider span {
+    width: 60px;
+    height: 1px;
+    background: var(--cream-dark);
+  }
+
+  /* ── Intro ── */
+  .intro {
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto;
+    padding-bottom: 2em;
+  }
+  .lead {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: var(--ink-light);
+  }
+  .lead:last-child {
+    font-weight: 500;
+    color: var(--forest);
+  }
+
+  /* ── Feature grid ── */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25em;
+    padding-bottom: 3em;
+  }
+  .feature-card {
+    background: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 16px;
+    padding: 2em;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+  }
+  .feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(43, 45, 64, 0.08);
+    border-color: var(--sage-light);
+  }
+  .feature-num {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 2em;
+    font-weight: 400;
+    color: var(--cream-dark);
+    line-height: 1;
+    display: block;
+    margin-bottom: 0.5em;
+  }
+  .feature-card:hover .feature-num {
+    color: var(--sage-light);
+  }
+  .feature-card h4 {
+    margin-bottom: 0.75em;
+    font-size: 0.85em;
+  }
+  .feature-card p {
+    font-size: 0.95em;
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  /* ── Audience ── */
+  .audience {
+    padding-bottom: 3em;
+  }
+  .audience h2 {
+    text-align: center;
+    margin-bottom: 1.5em;
+  }
+  .audience-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.25em;
+  }
+  .audience-item {
+    text-align: center;
+    padding: 1.75em 1.25em;
+    border-top: 2px solid var(--cream-dark);
+    transition: border-color 0.3s ease;
+  }
+  .audience-item:hover {
+    border-top-color: var(--gold);
+  }
+  .audience-item h4 {
+    font-size: 0.8em;
+    margin-bottom: 0.5em;
+  }
+  .audience-item p {
+    font-size: 0.9em;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  /* ── CTA quote ── */
+  .cta {
+    text-align: center;
+    padding: 1em 0 2em;
+  }
+  .cta blockquote {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 1.5em;
+    font-weight: 500;
+    color: var(--forest);
+    line-height: 1.5;
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+  .cta em {
+    color: var(--sage);
+    font-weight: 600;
+  }
+
+  /* ── Badge ── */
+  .badge {
+    text-align: center;
+    padding: 1em 0 4em;
+  }
+  .badge span {
+    display: inline-block;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 0.8em;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1.5px solid var(--gold);
+    border-radius: 99px;
+    padding: 0.6em 2.5em;
+    transition: all 0.3s ease;
+  }
+  .badge span:hover {
+    background: var(--gold);
+    color: var(--white);
+  }
+
+  @media (max-width: 720px) {
+    .hero {
+      padding: 2em 0 1.5em;
+    }
+    .grid {
+      grid-template-columns: 1fr;
+    }
+    .audience-grid {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .cta blockquote {
+      font-size: 1.25em;
+    }
+  }
+</style>
